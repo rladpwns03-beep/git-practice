@@ -1,0 +1,7 @@
+school
+lecture
+grades
+lab
+note
+class
+
